@@ -1,0 +1,6 @@
+numpy
+matplotlib
+librosa
+sounddevice
+torch
+openai-whisper
